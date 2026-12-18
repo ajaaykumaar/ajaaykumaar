@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="https://ajaaykumaar.github.io"><img src="https://img.shields.io/badge/Portfolio-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://ajaaykumaar.github.io/Ajaykumar_Yadav_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/ajaykumar-yadav-4784b122"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ajay.ceocoo@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
