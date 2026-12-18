@@ -6,29 +6,29 @@
     .t{font:600 13px 'JetBrains Mono',ui-monospace,monospace;fill:#94a0b8}
     .h{font:800 22px Inter,'Segoe UI',sans-serif;fill:#e6eaf2}
     .cp rect{fill:#111725;stroke:#232c40}
-    .cp{animation:lit 12s linear infinite}
+    .cp{animation:lit 24s linear infinite}
     .cp text{font:600 12px 'JetBrains Mono',ui-monospace,monospace;fill:#94a0b8;text-anchor:middle}
     .c1{animation-name:l1}.c2{animation-name:l2}.c3{animation-name:l3}.c4{animation-name:l4}.c5{animation-name:l5}
-    @keyframes l1{0%,13%{opacity:.45}14%,96%{opacity:1}100%{opacity:.45}}
-    @keyframes l2{0%,31%{opacity:.45}32%,96%{opacity:1}100%{opacity:.45}}
-    @keyframes l3{0%,49%{opacity:.45}50%,96%{opacity:1}100%{opacity:.45}}
-    @keyframes l4{0%,67%{opacity:.45}68%,96%{opacity:1}100%{opacity:.45}}
-    @keyframes l5{0%,85%{opacity:.45}86%,96%{opacity:1}100%{opacity:.45}}
-    .walker{animation:walk 12s linear infinite}
+    @keyframes l1{0%,15%{opacity:.45}16%,96%{opacity:1}100%{opacity:.45}}
+    @keyframes l2{0%,33%{opacity:.45}34%,96%{opacity:1}100%{opacity:.45}}
+    @keyframes l3{0%,51%{opacity:.45}52%,96%{opacity:1}100%{opacity:.45}}
+    @keyframes l4{0%,69%{opacity:.45}70%,96%{opacity:1}100%{opacity:.45}}
+    @keyframes l5{0%,87%{opacity:.45}88%,96%{opacity:1}100%{opacity:.45}}
+    .walker{animation:walk 24s linear infinite}
     @keyframes walk{0%{transform:translate(20px,82px);opacity:0}3%{opacity:1}94%{opacity:1}100%{transform:translate(850px,82px);opacity:0}}
-    .leg,.arm{transform-box:fill-box;transform-origin:50% 0;animation:swing .45s ease-in-out infinite alternate}
-    .l2,.a1{animation-delay:-.45s}
+    .leg,.arm{transform-box:fill-box;transform-origin:50% 0;animation:swing .65s ease-in-out infinite alternate}
+    .l2,.a1{animation-delay:-.65s}
     @keyframes swing{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
-    .bob{animation:bob .225s ease-in-out infinite alternate}
+    .bob{animation:bob .325s ease-in-out infinite alternate}
     @keyframes bob{to{transform:translateY(-1.5px)}}
-    .bug{animation:squash 12s linear infinite}
+    .bug{animation:squash 24s linear infinite}
     .b1{animation-name:sq1}.b2{animation-name:sq2}
-    @keyframes sq1{0%,42%{opacity:1}45%,100%{opacity:0}}
-    @keyframes sq2{0%,72%{opacity:1}75%,100%{opacity:0}}
+    @keyframes sq1{0%,45.5%{opacity:1}46.5%,100%{opacity:0}}
+    @keyframes sq2{0%,75.5%{opacity:1}76.5%,100%{opacity:0}}
     .ok{opacity:0}
-    .o1{animation:ok1 12s linear infinite}.o2{animation:ok2 12s linear infinite}
-    @keyframes ok1{0%,43%{opacity:0}46%,90%{opacity:1}100%{opacity:0}}
-    @keyframes ok2{0%,73%{opacity:0}76%,90%{opacity:1}100%{opacity:0}}
+    .o1{animation:ok1 24s linear infinite}.o2{animation:ok2 24s linear infinite}
+    @keyframes ok1{0%,46%{opacity:0}47%,92%{opacity:1}100%{opacity:0}}
+    @keyframes ok2{0%,76%{opacity:0}77%,92%{opacity:1}100%{opacity:0}}
     .ok text{font:700 12px Inter,'Segoe UI',sans-serif;fill:#22c55e}
     .lg{transform-box:fill-box;transform-origin:center;animation:wig .18s linear infinite alternate}
     @keyframes wig{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
@@ -40,8 +40,9 @@
     <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
   </defs>
   <rect class="bg" width="900" height="160" rx="16"/>
-  <text class="h" x="24" y="34">Senior QA Automation Engineer</text>
-  <text class="t" x="24" y="56">Playwright · TypeScript · AI-assisted testing · 13 years</text>
+  <text class="h" x="24" y="32">Ajaykumar R. Yadav</text>
+  <text x="24" y="54" font-family="Inter,'Segoe UI',sans-serif" font-weight="700" font-size="16" fill="url(#g)">Senior QA Automation Engineer</text>
+  <text class="t" x="820" y="54" text-anchor="end">Playwright · TypeScript · AI · 13 yrs</text>
   <g class="arr"><text x="836" y="36" font-size="22" fill="url(#g)" font-family="Inter,sans-serif" font-weight="800">→</text></g>
 
   <g class="cp c1" transform="translate(150 80)"><rect x="-34" y="-14" width="68" height="22" rx="6"/><text y="2">PLAN</text></g>
@@ -78,7 +79,7 @@
         <g class="arm a1"><line x1="12" y1="27" x2="8" y2="37" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/></g>
         <rect x="11" y="24" width="20" height="17" rx="6" fill="#38bdf8"/>
         <path d="M16 32.5l3 3 6-6" fill="none" stroke="#06210f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <g class="arm a2"><line x1="30" y1="27" x2="35" y2="36" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/><circle cx="37" cy="39" r="3.6" fill="rgba(125,211,252,.2)" stroke="#e6eaf2" stroke-width="1.6"/></g>
+        <g class="arm a2"><line x1="30" y1="27" x2="34" y2="35" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/><line x1="34" y1="35" x2="39" y2="45" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/><ellipse cx="42" cy="49" rx="5.5" ry="4.2" fill="rgba(125,211,252,.18)" stroke="#e6eaf2" stroke-width="1.5"/><path d="M37.5 49h9M42 45v8M39 46.5l6 5M45 46.5l-6 5" stroke="#e6eaf2" stroke-width=".7"/></g>
       </g>
     </g>
   </g>
