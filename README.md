@@ -1,3 +1,5 @@
+<p align="center"><img src="photo.jpg" alt="Ajaykumar Yadav" width="150"></p>
+
 <h1 align="center">Hi, I'm Ajaykumar Yadav 👋</h1>
 <h3 align="center">Senior QA Automation Engineer · Playwright · TypeScript · AI-assisted testing</h3>
 
