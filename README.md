@@ -1,7 +1,9 @@
-<p align="center"><img src="photo.jpg" alt="Ajaykumar Yadav" width="150"></p>
+<p align="center"><img src="photo.jpg" alt="Ajaykumar Yadav" width="96"></p>
 
 <h1 align="center">Hi, I'm Ajaykumar Yadav 👋</h1>
 <h3 align="center">Senior QA Automation Engineer · Playwright · TypeScript · AI-assisted testing</h3>
+
+<p align="center"><img src="banner.svg" alt="A tester robot walks through Plan, Cases, Run, Triage and Release, logging bugs on the way" width="100%"></p>
 
 <p align="center">
   <a href="https://ajaaykumaar.github.io"><img src="https://img.shields.io/badge/Portfolio-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
